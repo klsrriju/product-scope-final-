@@ -1,0 +1,150 @@
+{
+  "theme": "Ultra Premium Dark Mode",
+  "archetype": "Archetype 5 (Luxury) mixed with Archetype 4 (Swiss & High-Contrast)",
+  "design_philosophy": "Reject Sidebar/Cards/Charts/Tables. Create Intelligence Spaces, Research Canvases, Interactive Maps. Mission Control feel. Spatial layouts with pure black backgrounds.",
+  "colors": {
+    "backgrounds": {
+      "void": "#070707",
+      "surface_1": "#0F1117",
+      "surface_2": "#13151A",
+      "glass": "rgba(15, 17, 23, 0.6)",
+      "glass_light": "rgba(255, 255, 255, 0.03)"
+    },
+    "accents": {
+      "electric_violet": "#6D5DFB",
+      "deep_blue": "#0A2540",
+      "soft_cyan": "#00C2FF",
+      "glow_violet": "rgba(109, 93, 251, 0.15)",
+      "glow_cyan": "rgba(0, 194, 255, 0.15)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "tertiary": "#52525B",
+      "inverse": "#000000"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.05)",
+      "medium": "rgba(255, 255, 255, 0.1)",
+      "active": "rgba(109, 93, 251, 0.5)"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "headline": "Cabinet Grotesk, sans-serif",
+      "body": "Satoshi, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-none",
+      "h2": "text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl font-bold tracking-tight",
+      "h4": "text-xl font-medium tracking-tight",
+      "body": "text-base sm:text-lg text-[#A1A1AA] leading-relaxed",
+      "mono_label": "text-xs font-mono tracking-[0.2em] uppercase text-[#52525B]"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing, Spatial UI over boxed cards. Edges should fade into the void.",
+    "landing_page": {
+      "hero_padding": "py-32 md:py-48",
+      "section_gap": "gap-24 md:gap-32",
+      "container": "max-w-7xl mx-auto px-6"
+    },
+    "command_center": {
+      "canvas": "h-screen w-screen overflow-hidden bg-[#070707] relative",
+      "dock": "fixed bottom-8 left-1/2 -translate-x-1/2 z-50",
+      "feed": "fixed right-6 top-6 bottom-6 w-80 z-40 hidden lg:flex"
+    }
+  },
+  "motion_language": {
+    "framer_motion": {
+      "spring": "{ stiffness: 100, damping: 20 }",
+      "hover": "{ scale: 1.02, filter: 'brightness(1.2)' }",
+      "magnetic_dock": "Use framer-motion useMotionValue for cursor tracking to scale icons subtly",
+      "page_transition": "initial={{ opacity: 0, filter: 'blur(10px)' }} animate={{ opacity: 1, filter: 'blur(0px)' }} exit={{ opacity: 0, filter: 'blur(10px)' }}",
+      "radar_sweep": "rotate: 360, transition: { duration: 4, repeat: Infinity, ease: 'linear' }"
+    }
+  },
+  "components": {
+    "intelligence_core": {
+      "type": "Interactive Element",
+      "description": "Floating neural sphere in the center of the hero. Reacts to mouse position. Outer shell is dark with glowing Cyan/Violet nodes and connecting threads.",
+      "styles": "absolute inset-0 z-0 opacity-80 pointer-events-none"
+    },
+    "floating_dock": {
+      "description": "Arc Browser / visionOS inspired navigation. Pill shaped, pure glassmorphism.",
+      "styles": "flex items-center gap-4 px-6 py-3 rounded-full bg-[rgba(15,17,23,0.6)] backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)]"
+    },
+    "intelligence_feed": {
+      "description": "Live stream of insights on the right side. Not a panel, but text/nodes floating directly on the void background with subtle left-border tracking.",
+      "styles": "flex flex-col gap-6 pl-4 border-l border-white/5",
+      "item": "flex flex-col gap-1 group relative",
+      "item_hover": "before:absolute before:-left-[17px] before:top-1 before:h-2 before:w-2 before:rounded-full before:bg-[#6D5DFB] before:shadow-[0_0_10px_#6D5DFB]"
+    },
+    "module_space": {
+      "description": "The container for the 7 modules. Replaces the dashboard. Full canvas takeover with smooth enter transitions.",
+      "styles": "absolute inset-0 z-10 flex flex-col items-center justify-center pt-16 pb-32 px-8"
+    },
+    "radar_visualization": {
+      "description": "Concentric circles fading out. Glowing blips for competitors. Sweep line.",
+      "styles": "relative w-[600px] h-[600px] rounded-full border border-white/5 flex items-center justify-center"
+    },
+    "dna_strands": {
+      "description": "Feature Genome. Vertical or horizontal scrolling nodes connected by winding SVG paths.",
+      "styles": "flex gap-8 overflow-x-auto no-scrollbar py-12 w-full px-12"
+    },
+    "persona_profile": {
+      "description": "Synthetic user profile. Deep depth, layered text. No background card, just floating text blocks and a subtle wireframe head icon.",
+      "styles": "flex flex-col gap-4 text-left p-8 border border-white/5 bg-white/[0.02] rounded-3xl"
+    },
+    "simulation_chamber": {
+      "description": "Animated timeline scrubber at bottom. Particle system representing market share in the center.",
+      "styles": "relative h-full w-full flex flex-col justify-end pb-24 max-w-5xl mx-auto"
+    },
+    "network_graph": {
+      "description": "Threat & Opportunity Engine. Red for threats, Blue/Cyan for opportunities.",
+      "styles": "absolute inset-0 w-full h-full"
+    }
+  },
+  "landing_page_structure": {
+    "nav": "Transparent, sticky, Glassmorphism on scroll. Logo left, subtle CTA right.",
+    "hero": "Massive typography 'Build Less. Know More.' Subtitle underneath. Call to action button with inner glow. Intelligence Core behind it.",
+    "master_plan": "Inspired by Klikko. Numbered steps (1 SCAN, 2 SYNTHESIZE, 3 DOMINATE). Large layout, generous whitespace, tech-icon prefixed sub-blocks. Deep black background.",
+    "module_preview_grid": "Bento box or overlapping masonry of the 7 modules. Pure black cards with 1px border-white/5 and abstract glowing images inside.",
+    "cta_section": "Dark void with a massive glowing orb in the background. 'Your startup deserves an intelligence team.' CTA button.",
+    "footer": "Minimalistic. Large brand name, links, copyright."
+  },
+  "command_center_layout": {
+    "structure": "No sidebar. No topbar. Floating dock at bottom center. Intelligence feed docked to the right edge. Central interactive canvas.",
+    "navigation_flow": "Clicking dock icons swaps the central canvas content using Framer Motion AnimatePresence with scale/blur transitions."
+  },
+  "empty_states": {
+    "philosophy": "Never show 'No Data Found'.",
+    "pattern": "Show animated wireframes or scanning particle effects. Text: 'Calibrating signals...' or 'Deploying intelligence nodes...' with a subtle pulsing radar."
+  },
+  "mobile_patterns": {
+    "philosophy": "Gesture-first startup companion. Not a shrunk desktop.",
+    "patterns": "Swipe left/right to switch modules. Pull down to refresh intelligence feed. Bottom sheet for detailed node inspection. Tap to expand."
+  },
+  "testing": {
+    "data_testid_rules": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case."
+  },
+  "images": {
+    "ambient_glow_1": "https://images.unsplash.com/photo-1638438134099-a91e5373aaf0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxkYXJrJTIwYWJzdHJhY3QlMjBnbG93aW5nJTIwc3BoZXJlfGVufDB8fHx8MTc4MTA2NDcwNHww&ixlib=rb-4.1.0&q=85",
+    "tech_radar_texture": "https://images.unsplash.com/photo-1644088379091-d574269d422f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwxfHxkYXJrJTIwYWJzdHJhY3QlMjBuZXR3b3JrJTIwZ3JhcGglMjBjb25uZWN0aW5nJTIwbm9kZXN8ZW58MHx8fHwxNzgxMDY0NzA4fDA&ixlib=rb-4.1.0&q=85",
+    "network_graph_abstract": "https://images.unsplash.com/photo-1639322537228-f710d846310a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwzfHxkYXJrJTIwYWJzdHJhY3QlMjBuZXR3b3JrJTIwZ3JhcGglMjBjb25uZWN0aW5nJTIwbm9kZXN8ZW58MHx8fHwxNzgxMDY0NzA4fDA&ixlib=rb-4.1.0&q=85",
+    "dark_film_grain": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxzdWJ0bGUlMjBmaWxtJTIwZ3JhaW4lMjBkYXJrJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODEwNjQ3MDR8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Install required fonts: Cabinet Grotesk (for massive headings), JetBrains Mono (for tech labels), Satoshi (for body).",
+    "Install framer-motion, lucide-react, react-router-dom, clsx, tailwind-merge.",
+    "Do NOT use standard Shadcn cards, sidebars, or default layouts for the Command Center. Use pure absolute/fixed positioning, floating divs, and raw tailwind flex/grid for spatial layouts.",
+    "Implement the landing page first with heavy scrolling animations inspired by Klikko.in.",
+    "Implement the post-login shell (Command Center) with a dummy state showing the floating dock and empty center.",
+    "Populate the 7 modules as distinct components that render in the center canvas. They should be edge-to-edge experiences, not boxed.",
+    "Ensure the exact color codes provided (#070707, etc) are mapped in tailwind.config.js as background core.",
+    "Always use the `dark` class globally.",
+    "All interactive elements must have a `data-testid` attribute."
+  ]
+}
